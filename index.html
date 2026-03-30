@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Itminan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <img src="logo.png.jpg" class="logo">
+
+        <h1 class="title">Itminan</h1>
+        <p class="subtitle">Burnout Self-Assessment Tool</p>
+
+        <div class="nav">
+            <button onclick="showPage('quizPage', this)" class="active">Assessment</button>
+            <button onclick="showPage('awarenessPage', this)">Awareness</button>
+        </div>
+
+        <!-- QUIZ PAGE -->
+        <div id="quizPage" class="page active">
+            <div id="questions"></div>
+            <button class="main-btn" onclick="calculate()">Check Result</button>
+            <div id="result"></div>
+        </div>
+
+        <!-- AWARENESS PAGE -->
+        <div id="awarenessPage" class="page">
+            <div class="card">
+                <h3>What is Burnout?</h3>
+                <p>Burnout is a state of emotional and physical exhaustion caused by prolonged stress.</p>
+            </div>
+
+            <div class="card">
+                <h3>Symptoms</h3>
+                <p>Fatigue, low motivation, stress, difficulty focusing.</p>
+            </div>
+
+            <div class="card">
+                <h3>Causes</h3>
+                <p>Heavy workload, lack of control, poor balance.</p>
+            </div>
+
+            <div class="card">
+                <h3>Manager Guide</h3>
+                <p>Support employees, reduce pressure, and improve communication.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

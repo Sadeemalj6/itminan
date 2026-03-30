@@ -1,0 +1,141 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial;
+    background: #eef5f1;
+}
+
+/* Container */
+.container {
+    max-width: 700px;
+    margin: 50px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Logo */
+.logo {
+    display: block;
+    margin: 0 auto 10px;
+    width: 70px;
+}
+
+/* Title */
+.title {
+    font-size: 32px;
+    text-align: center;
+    color: #1b4332;
+}
+
+.subtitle {
+    text-align: center;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+/* Nav */
+.nav {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.nav button {
+    padding: 8px 15px;
+    border-radius: 20px;
+    border: none;
+    background: #d8e9e1;
+    cursor: pointer;
+}
+
+.nav button.active {
+    background: #2d6a4f;
+    color: white;
+}
+
+/* Question */
+.question {
+    background: #f1f8f5;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 12px;
+    border: 1px solid #d8e9e1;
+}
+
+/* Options */
+.options {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.options button {
+    flex: 1;
+    padding: 8px;
+    border-radius: 20px;
+    border: 1px solid #ccc;
+    background: white;
+    cursor: pointer;
+}
+
+.options button:hover {
+    background: #e6f4ee;
+}
+
+.options button.active {
+    background: #2d6a4f;
+    color: white;
+}
+
+/* Main button */
+.main-btn {
+    margin-top: 20px;
+    padding: 12px;
+    width: 100%;
+    background: #2d6a4f;
+    color: white;
+    border: none;
+    border-radius: 10px;
+}
+
+/* Result */
+.result {
+    margin-top: 25px;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.high {
+    background: #ffe5e5;
+    color: #b30000;
+}
+
+.medium {
+    background: #fff4e5;
+    color: #cc7a00;
+}
+
+.low {
+    background: #e6f7ec;
+    color: #1e7e34;
+}
+
+/* Pages */
+.page {
+    display: none;
+}
+
+.page.active {
+    display: block;
+}
+
+/* Cards */
+.card {
+    background: #f1f8f5;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 10px;
+}
